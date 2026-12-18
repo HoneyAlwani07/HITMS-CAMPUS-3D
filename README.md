@@ -42,4 +42,5 @@ A 3D web model of the Hyderabad Institute for Technology and Management Sciences
 ## Author
 
 Honey, 25BSCS007, Section 25BSCS - A
+Maheen Zara, 25BSCS004 
 Hyderabad Institute for Technology and Management Sciences
