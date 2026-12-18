@@ -32,9 +32,6 @@ A 3D web model of the Hyderabad Institute for Technology and Management Sciences
 ## Files
 
 - `index.html` : the whole project in one file (styles, code and the photos). The photos are stored as text at the top of the file.
-- `docs/Project_Proposal.pdf` : project proposal
-- `docs/flowchart.png` : flowchart of how the application works
-- `docs/Presentation.pptx` : project presentation
 - `README.md` : this file
 
 ## Built with
